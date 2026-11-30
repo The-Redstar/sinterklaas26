@@ -182,7 +182,7 @@ class Machine:
             case states.FINISHED:
                 self.persistent.set(FINAL_COMPLETED)
                 self.meta = None
-                self.handler = handle_page
+                self.handler = self.handle_page
                 self.output()
                 self.print("FINISHED")
 
@@ -403,10 +403,10 @@ class Machine:
                 break
             self.handler(e)
 
+        self.outputs.update()
+
         if self.next_state:
             self.set_state(self.next_state)
-        
-        self.outputs.update()
 
         if DUMMY:
             dummy.update()
