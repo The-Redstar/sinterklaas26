@@ -8,7 +8,10 @@ from time import sleep
 class Printer:
     def __init__(self):
         self.printer = Usb(0x04b8,0x0202)
+    def close(self):
+        self.printer.close()
     def reset(self):
+        self.printer.close()
         self.printer = Usb(0x04b8,0x0202)
     def print(self,page,attempts=-1):
         while attempts:
@@ -38,7 +41,7 @@ class Printer:
                 self.printer.ln()
                 self.printer.cut()
             except Exception as e:
-                print("!!!PRINTER PROBLEMS!!!")
+                print("!!!PRINTER PROBLEMS!!! (smart)")
                 print(e)
                 self.reset()
                 sleep(0.5)
