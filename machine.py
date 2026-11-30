@@ -23,6 +23,8 @@ except:
 else:
     DUMMY=False
 
+START_TIME = time.monotonic()
+
 states=types.SimpleNamespace()
 states.START="start"
 states.INDEXING="index"
@@ -87,6 +89,8 @@ class Machine:
                 self.output()
 
             # pages
+            case (states.PAGE,(6,6,6)):
+                raise Exception("666 - crash test")
             case (states.PAGE,pages.FINAL):
                 ready = (
                     self.persistent.has(STEAM_COMPLETED) and self.persistent.has(MEMORY_COMPLETED) and self.persistent.has(KEY_COMPLETED)
@@ -414,7 +418,15 @@ class Machine:
     def print(self,page):
         page = "".join(str(i) for i in page)
 
-        self.printer.print_smart(open_page(page))
+        page = open_page(page)
+        elapsed = int(time.monotonic() - START_TIME)
+        s = elapsed % 60
+        m = (elapsed//60)%60
+        h = elapsed//3600
+
+        page=page.replace("%TIME%",f"{h}:{m:02}:{s:02}")
+
+        self.printer.print_smart(page)
 
     def run(self):
         while True:
@@ -426,4 +438,19 @@ if __name__=="__main__":
     if DUMMY:
         COLORS[BLACK] = (80,80,80)
         BLINKING_COLORS[BLACK] = (80,80,80)
-    Machine().run()
+    
+    import traceback
+    while True:
+        try:
+            Machine().run()
+        except KeyboardInterrupt:
+            break
+        except:
+            e = traceback.format_exc()
+            print(e)
+            try:
+                Printer().print("ERROR - haal Marijn\n"+e,attempts=10)
+            except:
+                pass
+            print("CRASHED - REBOOTING PROGRAM")
+
