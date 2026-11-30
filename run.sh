@@ -2,7 +2,7 @@
 
 cd /home/marijn/sinterklaas26
 
-while 1; do
+while true; do
     python machine.py
     echo "REBOOTING..."
 done

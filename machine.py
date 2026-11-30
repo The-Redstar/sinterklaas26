@@ -445,7 +445,7 @@ if __name__=="__main__":
         m=Machine()
         m.run()
     except KeyboardInterrupt:
-        break
+        pass
     except:
         e = traceback.format_exc()
         print(e)
