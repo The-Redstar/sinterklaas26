@@ -5,13 +5,13 @@ de {pakjesavond-o-maat} heeft een aantal
 aansluitingen, bedieningselementen en
 weergave-elementen.
 
-zie onderstaande figuur: TODO controle
+zie onderstaande figuur:
 
                        C2            
    +-------------------''-------------+
-   |     .---.      .-.               |
- .-|    `\    `    K|?|               |
- | |   '. \   .'    '-'               |
+   |     .---.      .---.             |
+ .-|    `\    `     |  ?|K            |
+ | |   '. \   .'    '---'             |
  | |     \(\)/        (*)I1           |
  | |       D          (*)I2           |
  | |                  (*)I3           |

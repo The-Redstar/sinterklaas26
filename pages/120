@@ -1,3 +1,61 @@
 title: bediening
 ---
-TODO
+de {pakjesavond-o-maat} kan bediend worden
+met knoppen {B1-5}. de bediening is
+afhankelijk van de huidige staat van het
+systeem.
+
+paginazoekmodus:
+  dit is de stand waarin bestanden
+  opgevraagd kunnen worden.
+
+  in de paginazoekmodus knippert een van
+  de indicatorlampen {L1-3}. door knoppen
+  {B1-3} in te drukken, kan een waarde
+  worden samengestald uit de getallen {1},
+  {2} en {4} (zie hiervoor de bijbehorende
+  labels). terwijl knoppen {B1-3} worden
+  ingedrukt, verandert de kleur van de
+  indicatorlamp naar de combinatie van
+  kleuren toebehorend aan knoppen {B1-3}.
+  de kleur zwart wordt hierbij
+  vertegenwoordigd door zacht brandend wit
+  licht.
+
+  terwijl een selectie van de knoppen is
+  ingedrukt, kan B4 ("ok") worden
+  ingedrukt om de waarde te bevestigen.
+  na alle drie de cijfers van het
+  bestandsnummer te hebben ingevoerd,
+  print het systeem de pagina en schakelt
+  het systeem over op de paginamodus.
+
+paginamodus:
+  in de paginamodus wordt het nummer van
+  het geselecteerde bestand getoond op
+  indicatorlampen {L1-3}, gelijk zoals
+  tijdens het invoeren.
+
+  door op B4 te drukken, schakelt het
+  systeem terug naar de paginazoekmodus.
+
+  is de pagina een test, dan kan deze
+  gestart worden door alle drie de knoppen
+  {B1-3} tegelijk in te drukken. het
+  systeem schakelt dat over op de
+  desbetreffende testmodus.
+
+  is de pagina het pakjesavondprotocol, en
+  is aan alle voorwaarden voldaan, dan
+  brandt de indicatorlamp in {B5} en kan
+  deze ingedrukt worden om pakjesavond in
+  werking te stellen.
+
+testmodus:
+  de bediening tijdens een test hangt
+  volledig af van de test in kwestie.
+  wanneer de test slaagt, worden
+  indicatorlampen {L1-3} groen. wordt de
+  test afgekeurd, dan worden deze rood.
+  hierna schakelt het systeem terug op de
+  paginamodus voor de test.

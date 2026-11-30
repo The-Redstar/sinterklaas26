@@ -41,9 +41,9 @@ class Dummy:
         self.lo["bg"]="#aaa"
         self.hi["bg"]="#aaa"
 
-        self.l1=widget(6,3)
+        self.l1=widget(6,7)
         self.l2=widget(6,5)
-        self.l3=widget(6,7)
+        self.l3=widget(6,3)
 
         self.i1=widget(3,9)
         self.i2=widget(4,9)

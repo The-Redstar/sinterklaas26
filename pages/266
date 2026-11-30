@@ -1,6 +1,26 @@
 title: stoomtest
 ---
-TODO
+sluit voor het starten aansluiting {C2} aan
+op het stoomnetwerk van de pakjesboot.
 
+tijdens de test moet aangetoond worden dat
+de stoomboot in staat is verschillende
+drukniveaus te bereiken.
 
-tijd + kleuren
+de huidige druk wordt getoond op {D}. na een
+aantal seconden wordt de druk vastgelegd
+en vergeleken met de verwachte waarde.
+is de waarde (nagenoeg) correct, dan gaat
+op indicatorlampen {L1-3} een groen licht
+branden. wijkt de waarde iets meer af, dan
+verschijnt een geel licht. dit is een
+waarschuwing: als dit tweemaal gebeurt,
+is de stoomboot onveilig en wordt de test
+afgekeurd. is de waarde nog verder van de
+doelwaarde verwijderd, dan verschijnt een
+rood licht en wordt de test afgekeurd.
+
+de n#veaus zijn o##envolgn# ## # en #.
+als de #### # ########### ##### ## ####
+### ###### ########rd.
+
