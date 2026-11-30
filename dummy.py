@@ -236,6 +236,8 @@ def Color(r,g,b):
 class Usb:
     def __init__(self,_a,_b):
         pass
+    def close(self):
+        pass
     def text(self,t):
         dummy.print(t)
     def textln(self,t):

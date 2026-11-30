@@ -10,16 +10,17 @@ class Printer:
         self.printer = Usb(0x04b8,0x0202)
     def reset(self):
         self.printer = Usb(0x04b8,0x0202)
-    def print(self,page):
-        while True:
+    def print(self,page,attempts=-1):
+        while attempts:
             try:
                 self.printer.textln(page.strip())
                 self.printer.cut()
             except Exception as e:
-                print("!!!PRINTER PROBLEMS!!!")
+                print("!!!PRINTER PROBLEMS!!!",attempts)
                 print(e)
                 self.reset()
                 sleep(0.5)
+                attempts-=1
             else:
                 break
     def print_smart(self,page):

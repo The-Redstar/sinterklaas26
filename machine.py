@@ -442,12 +442,17 @@ if __name__=="__main__":
     import traceback
     while True:
         try:
-            Machine().run()
+            m=Machine()
+            m.run()
         except KeyboardInterrupt:
             break
         except:
             e = traceback.format_exc()
             print(e)
+            try:
+                m.printer.close()
+            except:
+                pass
             try:
                 Printer().print("ERROR - haal Marijn\n"+e,attempts=10)
             except:
