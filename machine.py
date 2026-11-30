@@ -440,22 +440,24 @@ if __name__=="__main__":
         BLINKING_COLORS[BLACK] = (80,80,80)
     
     import traceback
-    while True:
+
+    try:
+        m=Machine()
+        m.run()
+    except KeyboardInterrupt:
+        break
+    except:
+        e = traceback.format_exc()
+        print(e)
         try:
-            m=Machine()
-            m.run()
-        except KeyboardInterrupt:
-            break
+            m.printer.close()
         except:
-            e = traceback.format_exc()
-            print(e)
-            try:
-                m.printer.close()
-            except:
-                pass
-            try:
-                Printer().print("ERROR - haal Marijn\n"+e,attempts=10)
-            except:
-                pass
-            print("CRASHED - REBOOTING PROGRAM")
+            pass
+        try:
+            p=Printer()
+            p.print("ERROR - haal Marijn\n"+e,attempts=10)
+            p.close()
+        except:
+            pass
+        print("CRASHED PROGRAM")
 
