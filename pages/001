@@ -2,20 +2,20 @@ title: inhoudsopgave
 ---
 
 {0xx: pakjesavond-#-maat}
-  {[000]} start
+  {[000]} pakjesavond-o-maat
   {[001]} inhou##opgave
   {[002]} vrijwaring
   {[004]} #####me sleut##
-  {[06##} #### ### # ###
+  {[067#} #### ######
 
 {1xx: hand##idingen}
   {[100]} overzicht hardware
   {[120]} bediening
-  {[456]} handlei##ng g####### ##### zegt"
+  {[#5#]} handleiding ##### zegt"
 
 {2xx: tests}
-  {[237]} geheugentest
-  {[241]} identificatietest
+  {[2##]} geheugentest
+  {###1]} identificatietest
   {###6]} sto###est
 
 {3#x: #######}
@@ -27,14 +27,13 @@ title: inhoudsopgave
   {[404]} zoekgeraakte bestanden
   {[420]} samenstelling pakjesz###en
   {####]} #######mall##
-  {[#5#]} handleiding ##### zegt"
 
 {5xx: prot###llen}
   {[504]} voorbereiding pakje###ond
   {[#05]} afhandeling getuigen
   {[512]} {pakjesavond}
   {[##7]} pr##ocol geheugentest
-  {####]} protocol #######icatietest
+  {###1]} protocol #######icatietest
   ##### ### ####
   {[566]} protocol stoomtest
   ## #
@@ -43,10 +42,11 @@ title: inhoudsopgave
   {[605]} incident st#omstoring
   {[#22]} in##dent ver###en sleutel
   {[6###} ###ident boi#er#####sie
-  {[642]} inci#### vervalste #####test
-  {[650]} incident stoomlek
+  {[642]} inci#### #ervalste #####test
+  {[644]} inciden# ##val#te sl####l
+  {##50]} incident stoomle#
   ### ###### #
-  {[654]} verli###pakjeszakken
+  {[654]} verlo### pakjeszakken
 
 {7xx: notitie#}
  ## #####  ######### ##
