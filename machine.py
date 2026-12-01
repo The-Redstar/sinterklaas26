@@ -89,8 +89,8 @@ class Machine:
                 self.output()
 
             # pages
-            case (states.PAGE,(6,6,6)):
-                raise Exception("666 - crash test")
+            # case (states.PAGE,(6,6,6)):
+            #     raise Exception("666 - crash test")
             case (states.PAGE,pages.FINAL):
                 ready = (
                     self.persistent.has(STEAM_COMPLETED) and self.persistent.has(MEMORY_COMPLETED) and self.persistent.has(KEY_COMPLETED)
