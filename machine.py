@@ -195,8 +195,8 @@ class Machine:
         match e:
             case (events.PRESSED,"ok"):
                 self.meta.append(self.inp.b123)
-                self.outputs.rgb.set(*self.meta)
                 if len(self.meta)==3:
+                    self.outputs.rgb.set(*self.meta)
                     self((states.PAGE,tuple(self.meta)))
             case events.UPDATE:
                 colors = self.meta + [BLINK + self.inp.b123] + [OFF,OFF]
