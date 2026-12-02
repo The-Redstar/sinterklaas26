@@ -1,0 +1,22 @@
+title: notities stoomtest 4
+---
+
+er moeten drie waardes bereikt worden: 7,
+2 en 5. elke 12 seconden wordt de huidige
+waarde afgelezen.
+
+de wijzer mag er niet ver naast zitten.
+als de waarde afgerond klopt, is het goed.
+dan verschijnt er een groen lampje.
+
+als de waarde er maximaal 1 naast zit,
+krijg je een waarschuwing (geel lampje).
+daar mag je er maar 1 van hebben!
+
+als je meer dan 1 waarschuwing krijgt, of
+er een keer te ver naast zit, faalt de
+test.
+
+oh, en belangrijk! als de druk boven de 9
+komt, is het te gevaarlijk en wordt de
+test afgebroken.

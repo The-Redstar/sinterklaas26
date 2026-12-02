@@ -15,6 +15,6 @@ twee keer op "ok".
 ik heb ook een paar notities over de
 tests, waarin precies samengevat staat wat
 je ervoor moet doen:
-- {[701]} de stoomtest
-- {[702]} de geheugentest
-- {[703]} de identificatietest
+- {[710]} de stoomtest
+- {[720]} de geheugentest
+- {[730]} de identificatietest
